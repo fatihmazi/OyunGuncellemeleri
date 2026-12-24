@@ -1,0 +1,23 @@
+{
+  "app": "SayiAvcisi",
+  "build": 6,
+  "versionName": "1.5",
+  "date": "2026-12-24T18:09:06Z",
+  "notes": [
+    "Güncellemeler artık daha güvenli ve kesintiye dayanıklı",
+    "Güncelleme penceresi oyunun ortasında açılmıyor"
+  ],
+  "android": {
+    "build": 6,
+    "versionName": "1.5",
+    "date": "2026-12-24T18:09:06Z",
+    "notes": [
+      "Güncellemeler artık daha güvenli ve kesintiye dayanıklı",
+      "Güncelleme penceresi oyunun ortasında açılmıyor"
+    ],
+    "tag": "SayiAvcisi-6",
+    "url": "https://github.com/fatihmazi/OyunGuncellemeleri/releases/download/SayiAvcisi-6/SayiAvcisi.apk",
+    "size": 12521198,
+    "sha256": "0bfc8bd389a802073838e36ddb00c1bca7dc349d48702b88ed11036d6cb3f14a"
+  }
+}
