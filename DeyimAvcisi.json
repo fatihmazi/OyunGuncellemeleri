@@ -1,0 +1,29 @@
+{
+  "app": "DeyimAvcisi",
+  "build": 17,
+  "versionName": "3.0",
+  "date": "2026-12-24T18:08:41Z",
+  "notes": [
+    "Yanlış yaptığın sözler doğru zamanda yeniden karşına çıkıyor",
+    "LGS tarzı yeni sorular: bağlamdan anlama ve sözcük sıralama",
+    "Yüzlerce söz ve örnek cümle düzeltildi",
+    "Sesli okuma, yeni sesler ve daha okunaklı ekranlar",
+    "Güncellemeler artık daha güvenli ve kesintiye dayanıklı"
+  ],
+  "android": {
+    "build": 17,
+    "versionName": "3.0",
+    "date": "2026-12-24T18:08:41Z",
+    "notes": [
+      "Yanlış yaptığın sözler doğru zamanda yeniden karşına çıkıyor",
+      "LGS tarzı yeni sorular: bağlamdan anlama ve sözcük sıralama",
+      "Yüzlerce söz ve örnek cümle düzeltildi",
+      "Sesli okuma, yeni sesler ve daha okunaklı ekranlar",
+      "Güncellemeler artık daha güvenli ve kesintiye dayanıklı"
+    ],
+    "tag": "DeyimAvcisi-17",
+    "url": "https://github.com/fatihmazi/OyunGuncellemeleri/releases/download/DeyimAvcisi-17/DeyimAvcisi.apk",
+    "size": 13317373,
+    "sha256": "84e9c271b698942e86a80e876693b10a9be0d7a114bfd3531637bc655a82ec35"
+  }
+}
